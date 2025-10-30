@@ -1,0 +1,1 @@
+select * from sales order by product_id ASC, qty DESC;
